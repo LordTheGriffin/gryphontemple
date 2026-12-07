@@ -1,0 +1,13 @@
+{
+  "itemGroup.gryphontemple": "Example Mod Tab",
+  "block.gryphontemple.example_block": "Example Block",
+  "item.gryphontemple.example_item": "Example Item",
+
+  "gryphontemple.configuration.title": "Gryphon Temple Configs",
+  "gryphontemple.configuration.section.gryphontemple.common.toml": "Gryphon Temple Configs",
+  "gryphontemple.configuration.section.gryphontemple.common.toml.title": "Gryphon Temple Configs",
+  "gryphontemple.configuration.items": "Item List",
+  "gryphontemple.configuration.logDirtBlock": "Log Dirt Block",
+  "gryphontemple.configuration.magicNumberIntroduction": "Magic Number Text",
+  "gryphontemple.configuration.magicNumber": "Magic Number"
+}
